@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lorry Receipt</title>
+    <style>
+        body {
+            
+            font-family: Arial;
+        }
+        form {
+            width: 90%;
+            margin: auto;
+            padding: 5px;
+    
+        }
+        h1 {
+            text-align: center;
+    
+        }
+        input {
+        
+            width: 150px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Lorry Receipt</h1>
+    <form action="/save_lr" method="post">
+        Lr No <input type="text" name="lr_no">
+        Lr Date <input type="date" name="lr_date">
+        From <input type="text" name="from">
+        To <input type="text" name="to"><br><br>
+
+        Consignee <input type="text" name="consignee">
+        Consignor <input type="text" name="consignor">
+        Vehicle No <input type="text" name="vehicle_no">
+        Driver Name <input type="text" name="driver_name"><br><br>
+
+        Item Name <input type="text" name="item_name">
+        Item Qty <input type="number" name="item_qty">
+        Item Rate <input type="number" name="item_rate">
+        Item Price <input type="number" name="item_price">
+        Item Weight <input type="number" name="item_weight"><br><br>
+
+        Freight Charges <input type="number" name="freight_charges">
+        Hamali Charges <input type="number" name="hamli_charges">
+        Toll Charges <input type="number" name="toll_charges">
+        Total Charges <input type="number" name="total_charges"><br><br>
+
+        <div style="text-align:center">
+            <button style="padding: 8px 20px; font-size:16px;">Save Lr</button>
+        </div>
+    </form>
+</body>
+</html>
